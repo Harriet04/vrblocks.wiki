@@ -1,8 +1,10 @@
-Welcome to the vrblocks wiki!
+Welcome to the vrblocks wiki! (Group 1)
+
+[--> [Group 2's Page] <--](https://github.com/Hariet04/vrblocks/wiki/Home-(Group2))
 
 This wiki is an aid for additional contributors to understand how the current codebase is organized.
 
-[PLEASE NOTE: this wiki is not finished and some links may lead to empty pages]
+**[PLEASE NOTE: this wiki is not finished and some links may lead to empty pages]**
 
 Admittedly, we have not been faithful adherents of the tenets of Object Oriented Programming, and there is a lot of cross cutting between objects, a lot of public variables, and little respect for object hierarchies.
 
