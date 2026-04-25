@@ -14,7 +14,7 @@ This project has the following major parts.
   * [HandBoundUIHandler](https://github.com/Harriet04/vrblocks/wiki/HandBoundUIHandler)
   * [GameStartMenuManager](https://github.com/Harriet04/vrblocks/wiki/GameStartMenuManager)
 * The execution logic
-  * [ExecutionDirector](https://github.com/Harriet04/vrblocks/wiki/ExecutionDirector)
+  * [ExecutionDirector](https://github.com/Harriet04/vrblocks/wiki/Execution-Director)
   * [TurtleMovement](https://github.com/Harriet04/vrblocks/wiki/TurtleMovement)
   * [TurtleCommand](https://github.com/Harriet04/vrblocks/wiki/TurtleCommand)
 * The interaction
