@@ -1,5 +1,7 @@
 This page is dedicated to features added in the second academic year of this project by Group 2.
-Previous Group: [here]((https://github.com/Hariet04/vrblocks/wiki/Home-(Group-1))
+
+Previous Group: [here](https://github.com/Hariet04/vrblocks/wiki/Home-(Group-1))
+
 **[PLEASE NOTE: This wiki may not be fully complete and some links may lead to empty pages]**
 
 * Features Added
